@@ -1,0 +1,87 @@
+# Source Inventory
+
+## Node1 uploaded archive
+
+- `README.md`
+- `configs/mobilenetv2.yaml`
+- `configs/node1_rtx.yaml`
+- `configs/node2_jetson.yaml`
+- `configs/yolov8n.yaml`
+- `docs/METHODOLOGY.md`
+- `docs/NODE1_RTX.md`
+- `docs/NODE2_JETSON.md`
+- `docs/REPORT_TEMPLATE.md`
+- `models/onnx/yolov8n.onnx`
+- `requirements.txt`
+- `results/node1/CAMERA_STREAM_REPEATABILITY.md`
+- `results/node1/CAMERA_VIEWER_VALIDATION.md`
+- `results/node1/yolov8n_camera_stream_cpu.json`
+- `results/node1/yolov8n_camera_stream_cpu_run2.json`
+- `results/node1/yolov8n_onnxruntime_cpu_singlestream.json`
+- `results/node1/yolov8n_onnxruntime_cpu_test.json`
+- `scripts/00_install_node1.sh`
+- `scripts/00_install_node2.sh`
+- `scripts/01_download_models.sh`
+- `scripts/02_prepare_images.sh`
+- `scripts/03_run_node1_mobilenet.sh`
+- `scripts/04_run_node2_mobilenet.sh`
+- `scripts/05_run_node1_yolo.sh`
+- `scripts/06_run_node2_yolo.sh`
+- `scripts/07_collect_report.sh`
+- `src/__init__.py`
+- `src/common/__init__.py`
+- `src/common/image_io.py`
+- `src/common/metrics.py`
+- `src/common/telemetry.py`
+- `src/common/timer.py`
+- `src/postprocess/classification_postprocess.py`
+- `src/postprocess/yolo_postprocess.py`
+- `src/preprocess/imagenet_preprocess.py`
+- `src/preprocess/yolo_preprocess.py`
+- `src/runners/__init__.py`
+- `src/runners/compare_results.py`
+- `src/runners/display_camera_stream.py`
+- `src/runners/run_camera_stream.py`
+- `src/runners/run_onnxruntime.py`
+- `src/runners/run_tensorrt_trtexec.py`
+- `src/runners/view_camera_stream.py`
+- `yolov8n.pt`
+
+## Node2 uploaded archive
+
+- `README.md`
+- `configs/mobilenetv2.yaml`
+- `configs/node1_rtx.yaml`
+- `configs/node2_jetson.yaml`
+- `configs/yolov8n.yaml`
+- `docs/METHODOLOGY.md`
+- `docs/NODE1_RTX.md`
+- `docs/NODE2_JETSON.md`
+- `docs/REPORT_TEMPLATE.md`
+- `models/onnx/yolov8n.onnx`
+- `requirements.txt`
+- `results/node2/yolov8n_trt_tegrastats.log`
+- `scripts/00_install_node1.sh`
+- `scripts/00_install_node2.sh`
+- `scripts/01_download_models.sh`
+- `scripts/02_prepare_images.sh`
+- `scripts/03_run_node1_mobilenet.sh`
+- `scripts/04_run_node2_mobilenet.sh`
+- `scripts/05_run_node1_yolo.sh`
+- `scripts/06_run_node2_yolo.sh`
+- `scripts/07_collect_report.sh`
+- `src/__init__.py`
+- `src/common/__init__.py`
+- `src/common/image_io.py`
+- `src/common/metrics.py`
+- `src/common/telemetry.py`
+- `src/common/timer.py`
+- `src/postprocess/classification_postprocess.py`
+- `src/postprocess/yolo_postprocess.py`
+- `src/preprocess/imagenet_preprocess.py`
+- `src/preprocess/yolo_preprocess.py`
+- `src/runners/__init__.py`
+- `src/runners/compare_results.py`
+- `src/runners/run_camera_stream.py`
+- `src/runners/run_onnxruntime.py`
+- `src/runners/run_tensorrt_trtexec.py`

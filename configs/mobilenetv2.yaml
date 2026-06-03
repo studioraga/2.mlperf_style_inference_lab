@@ -1,0 +1,18 @@
+model:
+  name: mobilenetv2
+  task: image_classification
+  input_name: input
+  input_shape: [1, 3, 224, 224]
+  onnx_path: models/onnx/mobilenetv2.onnx
+  labels_path: data/labels/imagenet_classes.txt
+
+preprocess:
+  resize: [256, 256]
+  crop: [224, 224]
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+  layout: NCHW
+
+scenarios:
+  - singlestream
+  - offline

@@ -1,0 +1,21 @@
+node:
+  name: node1_rtx_workstation
+  role: ai_orchestration_gpu
+  device_type: x86_64_rtx
+  preferred_backends:
+    - onnxruntime_cuda
+    - tensorrt
+    - onnxruntime_cpu
+
+runtime:
+  warmup_runs: 20
+  measurement_runs: 200
+  batch_sizes: [1, 4, 8, 16]
+  precision: fp32
+
+telemetry:
+  nvidia_smi: true
+  interval_ms: 1000
+
+output:
+  result_dir: results/node1

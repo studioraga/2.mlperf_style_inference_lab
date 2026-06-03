@@ -1,0 +1,20 @@
+node:
+  name: node2_jetson_orin
+  role: edge_camera_inference_optional
+  device_type: jetson_orin
+  preferred_backends:
+    - tensorrt
+    - onnxruntime_cpu
+
+runtime:
+  warmup_runs: 20
+  measurement_runs: 200
+  batch_sizes: [1, 2, 4]
+  precision: fp16
+
+telemetry:
+  tegrastats: true
+  interval_ms: 1000
+
+output:
+  result_dir: results/node2
